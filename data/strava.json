@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-20T21:31:16Z",
-  "week_start": "2026-12-14",
+  "generated_at": "2026-12-21T05:28:30Z",
+  "week_start": "2026-12-21",
   "week": {
-    "runs": 3,
-    "miles": 9.2,
-    "pace_sec_per_mi": 498,
-    "elev_ft": 128,
-    "moving_time_s": 4584,
+    "runs": 0,
+    "miles": 0.0,
+    "pace_sec_per_mi": null,
+    "elev_ft": 0,
+    "moving_time_s": 0,
     "days": [
-      5.01,
       0.0,
-      3.23,
       0.0,
-      0.96,
+      0.0,
+      0.0,
+      0.0,
       0.0,
       0.0
     ]
@@ -52,7 +52,7 @@
     {"week_start":"2026-09-28","miles":0.0,"runs":0,"moving_time_s":0},
     {"week_start":"2026-10-05","miles":0.0,"runs":0,"moving_time_s":0},
     {"week_start":"2026-10-12","miles":0.0,"runs":0,"moving_time_s":0},
-    {"week_start":"2026-10-19","miles":30.7,"runs":5,"moving_time_s":14052},
+    {"week_start":"2026-10-19","miles":0.0,"runs":0,"moving_time_s":0},
     {"week_start":"2026-10-26","miles":10.4,"runs":3,"moving_time_s":4630},
     {"week_start":"2026-11-02","miles":26.9,"runs":6,"moving_time_s":12095},
     {"week_start":"2026-11-09","miles":22.1,"runs":8,"moving_time_s":9857},
@@ -60,7 +60,8 @@
     {"week_start":"2026-11-23","miles":1.1,"runs":1,"moving_time_s":488},
     {"week_start":"2026-11-30","miles":34.4,"runs":8,"moving_time_s":15227},
     {"week_start":"2026-12-07","miles":17.1,"runs":5,"moving_time_s":7552},
-    {"week_start":"2026-12-14","miles":9.2,"runs":3,"moving_time_s":4584}
+    {"week_start":"2026-12-14","miles":9.2,"runs":3,"moving_time_s":4584},
+    {"week_start":"2026-12-21","miles":0.0,"runs":0,"moving_time_s":0}
   ],
   "avg_from": "2026-09-14",
   "totals": {
@@ -68,11 +69,11 @@
     "ytd_miles": 685.3,
     "all_runs": 364,
     "all_miles": 1121.8,
-    "lifts_before_runs_this_week": 2
+    "lifts_before_runs_this_week": 0
   },
   "achievements": {
     "prs_30d": 20,
-    "achievements_30d": 80
+    "achievements_30d": 77
   },
   "feeling": "Legs were flat Monday, then the six on Wednesday clicked. Relative effort 103 and I still wanted another mile.",
   "pr": {
