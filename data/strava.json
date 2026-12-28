@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-28T01:00:25Z",
-  "week_start": "2026-12-21",
+  "generated_at": "2026-12-28T11:17:49Z",
+  "week_start": "2026-12-28",
   "week": {
-    "runs": 6,
-    "miles": 9.2,
-    "pace_sec_per_mi": 639,
-    "elev_ft": 597,
-    "moving_time_s": 5905,
+    "runs": 0,
+    "miles": 0.0,
+    "pace_sec_per_mi": null,
+    "elev_ft": 0,
+    "moving_time_s": 0,
     "days": [
-      2.82,
       0.0,
       0.0,
-      0.52,
       0.0,
-      0.49,
-      5.42
+      0.0,
+      0.0,
+      0.0,
+      0.0
     ]
   },
   "latest": {
@@ -57,7 +57,7 @@
     {"week_start":"2026-10-05","miles":0.0,"runs":0,"moving_time_s":0},
     {"week_start":"2026-10-12","miles":0.0,"runs":0,"moving_time_s":0},
     {"week_start":"2026-10-19","miles":0.0,"runs":0,"moving_time_s":0},
-    {"week_start":"2026-10-26","miles":10.4,"runs":3,"moving_time_s":4630},
+    {"week_start":"2026-10-26","miles":0.0,"runs":0,"moving_time_s":0},
     {"week_start":"2026-11-02","miles":26.9,"runs":6,"moving_time_s":12095},
     {"week_start":"2026-11-09","miles":22.1,"runs":8,"moving_time_s":9857},
     {"week_start":"2026-11-16","miles":9.2,"runs":3,"moving_time_s":3939},
@@ -65,7 +65,8 @@
     {"week_start":"2026-11-30","miles":34.4,"runs":8,"moving_time_s":15227},
     {"week_start":"2026-12-07","miles":17.1,"runs":5,"moving_time_s":7552},
     {"week_start":"2026-12-14","miles":9.2,"runs":3,"moving_time_s":4584},
-    {"week_start":"2026-12-21","miles":9.2,"runs":6,"moving_time_s":5905}
+    {"week_start":"2026-12-21","miles":9.2,"runs":6,"moving_time_s":5905},
+    {"week_start":"2026-12-28","miles":0.0,"runs":0,"moving_time_s":0}
   ],
   "avg_from": "2026-09-14",
   "totals": {
@@ -73,7 +74,7 @@
     "ytd_miles": 694.5,
     "all_runs": 370,
     "all_miles": 1131.0,
-    "lifts_before_runs_this_week": 6
+    "lifts_before_runs_this_week": 0
   },
   "achievements": {
     "prs_30d": 20,
