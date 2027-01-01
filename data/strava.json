@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T06:10:13Z",
+  "generated_at": "2027-01-01T06:44:45Z",
   "week_start": "2026-12-28",
   "week": {
     "runs": 1,
@@ -66,15 +66,15 @@
   ],
   "avg_from": "2026-09-14",
   "totals": {
-    "ytd_runs": 210,
-    "ytd_miles": 695.3,
+    "ytd_runs": 0,
+    "ytd_miles": 0.0,
     "all_runs": 371,
     "all_miles": 1131.8,
     "lifts_before_runs_this_week": 1
   },
   "achievements": {
-    "prs_30d": 20,
-    "achievements_30d": 75
+    "prs_30d": 18,
+    "achievements_30d": 68
   },
   "feeling": "Legs were flat Monday, then the six on Wednesday clicked. Relative effort 103 and I still wanted another mile.",
   "pr": {
